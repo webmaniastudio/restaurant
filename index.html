@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="theme-color" content="#0b0d11"/>
+  <title>web mania | رستوران</title>
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=El+Messiri:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css"/>
+</head>
+<body data-site="webmania">
+  <!-- Background -->
+  <canvas id="bg-steam" aria-hidden="true"></canvas>
+  <div class="bg-grain" aria-hidden="true"></div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div id="nav-overlay" class="nav-overlay" hidden></div>
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="web mania">
+        <span class="mark"></span>
+        <span class="brand">web mania</span>
+      </a>
+      <nav class="primary-nav" id="nav">
+        <a href="#about">درباره</a>
+        <a href="menu.html">منو</a>
+        <a href="#specials">ویژه‌ها</a>
+        <a href="#gallery">گالری</a>
+        <a href="#contact">تماس</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn-primary glow" href="#contact">رزرو میز</a>
+        <button class="hamburger" id="hamburger" aria-label="منو" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div class="hero-copy" data-reveal>
+        <span class="chip">طعم‌های آتشین • سرو سریع</span>
+        <h1><span class="grad">web mania</span> تجربه‌ای معرکه از غذاهای مدرن با ادویه‌های امضایی.</h1>
+        <p class="muted">با مواد اولیه تازه، سس‌های اختصاصی و پخت حرفه‌ای؛ هر لقمه یک داستان.</p>
+        <div class="cta">
+          <a class="btn btn-primary glow" href="menu.html">مشاهده منو</a>
+          <a class="btn btn-ghost glow" href="#specials">ویژه امروز</a>
+        </div>
+        <ul class="badges">
+          <li class="badge"><span>حلال</span></li>
+          <li class="badge"><span>تحویل سریع</span></li>
+          <li class="badge"><span>داینامیک منو</span></li>
+        </ul>
+      </div>
+      <div class="hero-media" data-reveal>
+        <figure class="plate-card">
+          <img src="https://picsum.photos/seed/webmania-hero/1200/800" alt="بشقاب امضایی web mania" width="1200" height="800" loading="eager" decoding="async">
+          <figcaption>بشقاب امضایی “Saffron Ember”</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Specials -->
+  <section class="section" id="specials">
+    <div class="container">
+      <div class="section-title" data-reveal>
+        <h2>پیشنهادهای ویژه</h2>
+        <p class="muted">هر روز تازه و جذاب</p>
+      </div>
+      <div class="grid cards-3">
+        <article class="card spice" data-reveal>
+          <a class="card-link" href="menu.html#specials">
+            <img src="https://picsum.photos/seed/webmania-sp-1/1200/800" alt="چیکن سافران" width="1200" height="800" loading="lazy">
+            <div class="meta">
+              <span class="pill">تند</span>
+              <h3>چیکن سافران گریل</h3>
+              <p class="muted">سینه مرغ مرینت با زعفران و فلفل دودی</p>
+            </div>
+          </a>
+        </article>
+        <article class="card spice" data-reveal>
+          <a class="card-link" href="menu.html#specials">
+            <img src="https://picsum.photos/seed/webmania-sp-2/1200/800" alt="پاستا امبر" width="1200" height="800" loading="lazy">
+            <div class="meta">
+              <span class="pill">ملایم</span>
+              <h3>پاستا امبر</h3>
+              <p class="muted">سس خامه‌ای با چیلی کاراملایز و قارچ</p>
+            </div>
+          </a>
+        </article>
+        <article class="card spice" data-reveal>
+          <a class="card-link" href="menu.html#specials">
+            <img src="https://picsum.photos/seed/webmania-sp-3/1200/800" alt="برگر وب مانیا" width="1200" height="800" loading="lazy">
+            <div class="meta">
+              <span class="pill">پُرخور</span>
+              <h3>برگر وب مانیا</h3>
+              <p class="muted">گوشت دست‌کوب، پنیر ذوب و سس امضایی</p>
+            </div>
+          </a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="about">
+    <div class="container about-grid">
+      <div class="sheet" data-reveal>
+        <h2>داستان web mania</h2>
+        <p class="muted">ما عاشق طعم و جزئیاتیم. ادویه‌های دست‌ساز، پخت حرفه‌ای و دیزاین بشقاب، چیزی‌ست که web mania را متفاوت می‌کند.</p>
+        <ul class="list">
+          <li>مواد اولیه تازه و محلی</li>
+          <li>دسترس‌پذیری و سرعت سرو</li>
+          <li>منو پویا براساس فصل</li>
+        </ul>
+      </div>
+      <div class="sheet" data-reveal>
+        <h3>ساعت کاری</h3>
+        <ul class="hours">
+          <li><b>شنبه تا چهارشنبه:</b> 12:00 — 23:00</li>
+          <li><b>پنجشنبه و جمعه:</b> 12:00 — 00:30</li>
+        </ul>
+        <h3 style="margin-top:12px">آدرس</h3>
+        <p class="muted">تهران، خیابان نمونه، پلاک 12 — web mania</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section class="section" id="gallery">
+  <div class="container">
+    <div class="section-title" data-reveal>
+      <h2>گالری</h2>
+      <p class="muted">چند نمای خوشمزه از آشپزخانه ما</p>
+    </div>
+
+    <!-- گالری منظم -->
+    <div class="gallery" id="gallery-grid" data-reveal>
+      <figure class="g-item">
+        <img src="https://picsum.photos/seed/webmania-g1/1200/900" alt="گالری 1" width="1200" height="900" loading="lazy" decoding="async">
+      </figure>
+      <figure class="g-item">
+        <img src="https://picsum.photos/seed/webmania-g2/1200/900" alt="گالری 2" width="1200" height="900" loading="lazy" decoding="async">
+      </figure>
+      <figure class="g-item">
+        <img src="https://picsum.photos/seed/webmania-g3/1200/900" alt="گالری 3" width="1200" height="900" loading="lazy" decoding="async">
+      </figure>
+      <figure class="g-item">
+        <img src="https://picsum.photos/seed/webmania-g4/1200/900" alt="گالری 4" width="1200" height="900" loading="lazy" decoding="async">
+      </figure>
+      <!-- آیتم‌های بیشتر هم می‌تونی اضافه کنی -->
+    </div>
+  </div>
+</section>
+
+  <!-- Contact / Reservation -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-title" data-reveal>
+        <h2>رزرو و تماس</h2>
+        <p class="muted">همین حالا میز رزرو کن</p>
+      </div>
+      <div class="contact-grid" data-reveal>
+        <form id="reserve-form" class="sheet form">
+          <div class="field">
+            <label for="name">نام</label>
+            <input id="name" class="input" required placeholder="نام شما">
+          </div>
+          <div class="field">
+            <label for="phone">تلفن</label>
+            <input id="phone" class="input" inputmode="tel" required placeholder="09xxxxxxxxx">
+          </div>
+          <div class="field two">
+            <div>
+              <label for="date">تاریخ</label>
+              <input id="date" type="date" class="input" required>
+            </div>
+            <div>
+              <label for="time">ساعت</label>
+              <input id="time" type="time" class="input" required>
+            </div>
+          </div>
+          <div class="field">
+            <label for="count">تعداد نفرات</label>
+            <input id="count" type="number" min="1" max="20" class="input" value="2" required>
+          </div>
+          <button class="btn btn-primary glow" type="submit">ثبت رزرو</button>
+        </form>
+        <div class="sheet">
+          <h3>web mania</h3>
+          <p class="muted">ایمیل: <a href="mailto:hello@webmania.example">hello@webmania.example</a></p>
+          <p class="muted">تلفن: <a href="tel:+982100000000">021-00000000</a></p>
+          <p class="muted">اینستاگرام • گوگل مپ</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="logo"><span class="mark"></span><span class="brand">web mania</span></div>
+      <span class="muted">© تمامی حقوق برای web mania محفوظ است.</span>
+      <a class="btn btn-secondary glow" href="menu.html">منو</a>
+    </div>
+  </footer>
+
+  <script src="assets/scripts.js"></script>
+</body>
+</html>

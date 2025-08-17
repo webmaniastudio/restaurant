@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="theme-color" content="#0b0d11"/>
+  <title>منو | web mania</title>
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=El+Messiri:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css"/>
+</head>
+<body data-site="webmania">
+  <canvas id="bg-steam" aria-hidden="true"></canvas>
+  <div class="bg-grain" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div id="nav-overlay" class="nav-overlay" hidden></div>
+    <div class="container header-inner">
+      <a href="index.html" class="logo"><span class="mark"></span><span class="brand">web mania</span></a>
+      <nav class="primary-nav" id="nav">
+        <a href="index.html#about">درباره</a>
+        <a href="#menu">منو</a>
+        <a href="index.html#contact">رزرو</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn-primary glow" href="index.html#contact">رزرو میز</a>
+        <button class="hamburger" id="hamburger" aria-label="منو" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <section class="subhero">
+    <div class="container">
+      <h1>منوی web mania</h1>
+      <p class="muted">اسکرول کن و خوشمزه‌ها رو انتخاب کن</p>
+    </div>
+  </section>
+
+  <main class="section" id="menu">
+    <div class="container">
+      <!-- Filters -->
+      <div class="filters sheet" data-reveal>
+        <div class="chips">
+          <button class="chip chip-active" data-filter="all">همه</button>
+          <button class="chip" data-filter="starters">پیش‌غذا</button>
+          <button class="chip" data-filter="mains">غذای اصلی</button>
+          <button class="chip" data-filter="pasta">پاستا</button>
+          <button class="chip" data-filter="burger">برگر</button>
+          <button class="chip" data-filter="dessert">دسر</button>
+          <button class="chip" data-filter="drink">نوشیدنی</button>
+        </div>
+        <div class="opts">
+          <label class="opt"><input type="checkbox" id="vegOnly"> گیاهی</label>
+          <label class="opt"><input type="checkbox" id="spicyOnly"> تند</label>
+          <input id="search" class="input search" placeholder="جستجوی غذا...">
+          <select id="sort" class="input">
+            <option value="popular">محبوب‌ترین</option>
+            <option value="price-asc">ارزان‌تر</option>
+            <option value="price-desc">گران‌تر</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Menu Grid -->
+      <div class="grid cards-3" id="menu-grid">
+        <!-- Each card has data attributes -->
+        <article class="card dish" data-cat="starters" data-veg="true" data-spicy="false" data-price="180" data-pop="95" data-reveal>
+          <img src="https://picsum.photos/seed/wm-starter-1/1200/800" alt="سالاد سزار" width="1200" height="800" loading="lazy">
+          <div class="meta">
+            <div class="dish-row"><h3>سالاد سزار</h3><span class="price">۱۸۰</span></div>
+            <p class="muted">کاهو رومی، پنیر پارمزان، کروتان، سس خانگی</p>
+            <div class="icons"><span class="i-leaf" title="گیاهی"></span></div>
+          </div>
+        </article>
+
+        <article class="card dish" data-cat="mains" data-veg="false" data-spicy="true" data-price="340" data-pop="90" data-reveal>
+          <img src="https://picsum.photos/seed/wm-main-1/1200/800" alt="چیکن چیلی" width="1200" height="800" loading="lazy">
+          <div class="meta">
+            <div class="dish-row"><h3>چیکن چیلی</h3><span class="price">۳۴۰</span></div>
+            <p class="muted">مرغ ترد با سس چیلی کاراملایز</p>
+            <div class="icons"><span class="i-fire" title="تند"></span></div>
+          </div>
+        </article>
+
+        <article class="card dish" data-cat="pasta" data-veg="false" data-spicy="false" data-price="290" data-pop="85" data-reveal>
+          <img src="https://picsum.photos/seed/wm-pasta-1/1200/800" alt="پاستا آلفردو" width="1200" height="800" loading="lazy">
+          <div class="meta">
+            <div class="dish-row"><h3>پاستا آلفردو</h3><span class="price">۲۹۰</span></div>
+            <p class="muted">سس خامه‌ای با مرغ و قارچ</p>
+          </div>
+        </article>
+
+        <article class="card dish" data-cat="burger" data-veg="false" data-spicy="false" data-price="310" data-pop="92" data-reveal>
+          <img src="https://picsum.photos/seed/wm-burger-1/1200/800" alt="برگر امضایی" width="1200" height="800" loading="lazy">
+          <div class="meta">
+            <div class="dish-row"><h3>برگر امضایی</h3><span class="price">۳۱۰</span></div>
+            <p class="muted">گوشت دست‌کوب، پنیر گودا، سس وب مانیا</p>
+          </div>
+        </article>
+
+        <article class="card dish" data-cat="dessert" data-veg="true" data-spicy="false" data-price="160" data-pop="80" data-reveal>
+          <img src="https://picsum.photos/seed/wm-dessert-1/1200/800" alt="تیـرامیسو" width="1200" height="800" loading="lazy">
+          <div class="meta">
+            <div class="dish-row"><h3>تیرامیسو</h3><span class="price">۱۶۰</span></div>
+            <p class="muted">لیدی‌فینگر، ماسکارپونه و پودر قهوه</p>
+          </div>
+        </article>
+
+        <article class="card dish" data-cat="drink" data-veg="true" data-spicy="false" data-price="90" data-pop="70" data-reveal>
+          <img src="https://picsum.photos/seed/wm-drink-1/1200/800" alt="لیموناد تازه" width="1200" height="800" loading="lazy">
+          <div class="meta">
+            <div class="dish-row"><h3>لیموناد تازه</h3><span class="price">۹۰</span></div>
+            <p class="muted">لیموی تازه و نعنا</p>
+          </div>
+        </article>
+
+        <!-- چند آیتم دیگر -->
+        <article class="card dish" data-cat="starters" data-veg="true" data-spicy="true" data-price="150" data-pop="75" data-reveal>
+          <img src="https://picsum.photos/seed/wm-starter-2/1200/800" alt="بال‌ چیلی" width="1200" height="800" loading="lazy">
+          <div class="meta">
+            <div class="dish-row"><h3>بال‌ چیلی</h3><span class="price">۱۵۰</span></div>
+            <p class="muted">فلفلی و کاراملایز</p>
+            <div class="icons"><span class="i-fire" title="تند"></span><span class="i-leaf off"></span></div>
+          </div>
+        </article>
+
+        <article class="card dish" data-cat="mains" data-veg="false" data-spicy="false" data-price="360" data-pop="88" data-reveal>
+          <img src="https://picsum.photos/seed/wm-main-2/1200/800" alt="استیک" width="1200" height="800" loading="lazy">
+          <div class="meta">
+            <div class="dish-row"><h3>استیک امبر</h3><span class="price">۳۶۰</span></div>
+            <p class="muted">سوفله کره سیر و سبزیجات گریل</p>
+          </div>
+        </article>
+        <article class="card dish" data-cat="mains" data-veg="false" data-spicy="false" data-price="360" data-pop="88" data-reveal>
+          <img src="https://picsum.photos/seed/wm-main-2/1200/800" alt="استیک" width="1200" height="800" loading="lazy">
+          <div class="meta">
+            <div class="dish-row"><h3>استیک امبر</h3><span class="price">۳۶۰</span></div>
+            <p class="muted">سوفله کره سیر و سبزیجات گریل</p>
+          </div>
+        </article>
+        <article class="card dish" data-cat="mains" data-veg="false" data-spicy="false" data-price="360" data-pop="88" data-reveal>
+          <img src="https://picsum.photos/seed/wm-main-2/1200/800" alt="استیک" width="1200" height="800" loading="lazy">
+          <div class="meta">
+            <div class="dish-row"><h3>استیک امبر</h3><span class="price">۳۶۰</span></div>
+            <p class="muted">سوفله کره سیر و سبزیجات گریل</p>
+          </div>
+        </article>
+        <article class="card dish" data-cat="mains" data-veg="false" data-spicy="false" data-price="360" data-pop="88" data-reveal>
+          <img src="https://picsum.photos/seed/wm-main-2/1200/800" alt="استیک" width="1200" height="800" loading="lazy">
+          <div class="meta">
+            <div class="dish-row"><h3>استیک امبر</h3><span class="price">۳۶۰</span></div>
+            <p class="muted">سوفله کره سیر و سبزیجات گریل</p>
+          </div>
+        </article>
+        <article class="card dish" data-cat="mains" data-veg="false" data-spicy="false" data-price="360" data-pop="88" data-reveal>
+          <img src="https://picsum.photos/seed/wm-main-2/1200/800" alt="استیک" width="1200" height="800" loading="lazy">
+          <div class="meta">
+            <div class="dish-row"><h3>استیک امبر</h3><span class="price">۳۶۰</span></div>
+            <p class="muted">سوفله کره سیر و سبزیجات گریل</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="logo"><span class="mark"></span><span class="brand">web mania</span></div>
+      <a class="btn btn-secondary glow" href="index.html">صفحه اصلی</a>
+    </div>
+  </footer>
+
+  <script src="assets/scripts.js"></script>
+</body>
+</html>
